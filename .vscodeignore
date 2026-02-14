@@ -1,0 +1,13 @@
+.vscode/**
+src/**
+node_modules/**
+tsconfig.json
+**/*.ts
+**/*.map
+test
+**/__pycache__/**
+*.py
+!python/**/*.py
+bun.lock
+.github/**
+*.vsix

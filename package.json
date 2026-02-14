@@ -1,0 +1,83 @@
+{
+  "name": "lumora-preview",
+  "displayName": "Lumora Preview",
+  "description": "Live preview for Lumora Page classes in VSCode",
+  "version": "0.1.0",
+  "publisher": "krypton-byte",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/krypton-byte/lumora"
+  },
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Visualization",
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:python"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "lumora.openPreview",
+        "title": "Lumora: Open Preview",
+        "icon": "$(open-preview)"
+      },
+      {
+        "command": "lumora.refreshPreview",
+        "title": "Lumora: Refresh Preview",
+        "icon": "$(refresh)"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "lumora.openPreview",
+        "key": "ctrl+shift+l",
+        "when": "editorLangId == python && lumora.isPreviewFile"
+      },
+      {
+        "command": "lumora.refreshPreview",
+        "key": "ctrl+shift+r",
+        "when": "editorLangId == python && lumora.isPreviewFile"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "when": "editorLangId == python && lumora.isPreviewFile",
+          "command": "lumora.openPreview",
+          "group": "navigation"
+        },
+        {
+          "when": "editorLangId == python && lumora.isPreviewFile",
+          "command": "lumora.refreshPreview",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Lumora Preview",
+      "properties": {
+        "lumora.pythonPath": {
+          "type": "string",
+          "default": "",
+          "description": "Path to the Python executable. Leave empty to auto-detect from the workspace venv."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package --no-dependencies",
+    "vscode:prepublish": "tsc -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0"
+  }
+}
