@@ -11,3 +11,5 @@ test
 bun.lock
 .github/**
 *.vsix
+assets/icon.svg
+assets/screenshot*.png

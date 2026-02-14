@@ -1,12 +1,26 @@
 {
   "name": "lumora-preview",
   "displayName": "Lumora Preview",
-  "description": "Live preview for Lumora Page classes in VSCode",
+  "description": "Live preview for Lumora Page classes directly inside VS Code. See your composable image layouts, slides, and documents update in real-time as you type — with zoom, pan, tabbed multi-page preview, and checkerboard transparency.",
   "version": "0.1.0",
   "publisher": "krypton-byte",
+  "author": {
+    "name": "krypton-byte",
+    "url": "https://github.com/krypton-byte"
+  },
+  "license": "MIT",
+  "icon": "assets/icon.png",
+  "homepage": "https://github.com/krypton-byte/lumora-vsix#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/krypton-byte/lumora"
+    "url": "https://github.com/krypton-byte/lumora-vsix"
+  },
+  "bugs": {
+    "url": "https://github.com/krypton-byte/lumora-vsix/issues"
+  },
+  "galleryBanner": {
+    "color": "#1A1A2E",
+    "theme": "dark"
   },
   "engines": {
     "vscode": "^1.85.0"
@@ -14,6 +28,17 @@
   "categories": [
     "Visualization",
     "Other"
+  ],
+  "keywords": [
+    "lumora",
+    "preview",
+    "python",
+    "image",
+    "slide",
+    "pdf",
+    "live-preview",
+    "pillow",
+    "composable"
   ],
   "activationEvents": [
     "onLanguage:python"

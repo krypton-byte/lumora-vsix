@@ -1,9 +1,23 @@
-# Lumora Preview — VSCode Extension
+<p align="center">
+  <img src="assets/icon.png" alt="Lumora Preview" width="128" height="128">
+</p>
 
-Live preview for [Lumora](https://github.com/krypton-byte/lumora) `Page` classes directly inside VS Code.
-See your slides and documents update in real-time as you type.
+<h1 align="center">Lumora Preview — VSCode Extension</h1>
+
+<p align="center">
+  Live preview for <a href="https://github.com/krypton-byte/lumora">Lumora</a> <code>Page</code> classes directly inside VS Code.<br>
+  See your slides and documents update in real-time as you type.
+</p>
 
 ## Features
+
+<p align="center">
+  <img src="assets/screenshot1.png" alt="Lumora Preview in action" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/screenshot2.png" alt="Lumora Preview UI" width="800">
+</p>
 
 - **Auto-detection** — files starting with `# @lumora-file-preview` are automatically recognized
 - **Tabbed preview** — each `Page` subclass with `__lumora_preview__ = True` gets its own tab

@@ -1,0 +1,80 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- 
+      Lumora Icon Design
+      Concept: Abstract prism/stack of composable layers fanning out.
+      Colors: Deep Indigo (#1A1A2E), Vibrant Violet (#6C63FF), Warm Amber (#FFB347).
+    -->
+
+    <defs>
+        <!-- Background Gradient: Subtle depth -->
+        <radialGradient id="bg_grad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(362.1)">
+            <stop offset="0" stop-color="#2A2A45"/>
+            <stop offset="1" stop-color="#1A1A2E"/>
+        </radialGradient>
+
+        <!-- Card 1 (Back/Bottom) - Deep Violet -->
+        <linearGradient id="card1_grad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#4B4699" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#2D2A5C" stop-opacity="0.8"/>
+        </linearGradient>
+
+        <!-- Card 2 (Middle) - Vibrant Violet -->
+        <linearGradient id="card2_grad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#847DFF" stop-opacity="0.95"/>
+            <stop offset="100%" stop-color="#6C63FF" stop-opacity="0.85"/>
+        </linearGradient>
+
+        <!-- Card 3 (Front/Top) - Warm Amber (The "Light") -->
+        <linearGradient id="card3_grad" x1="140" y1="110" x2="300" y2="380" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFD68A" stop-opacity="1"/>
+            <stop offset="100%" stop-color="#FFB347" stop-opacity="0.9"/>
+        </linearGradient>
+
+        <!-- Soft Light Ray/Glow -->
+        <linearGradient id="light_ray" x1="256" y1="0" x2="256" y2="512" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#FFB347" stop-opacity="0.15"/>
+            <stop offset="1" stop-color="#FFB347" stop-opacity="0"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Background -->
+    <rect width="512" height="512" fill="url(#bg_grad)"/>
+
+    <!-- Subtle refractive light ray in background -->
+    <path d="M256 0 L360 512 L152 512 Z" fill="url(#light_ray)"/>
+
+    <!-- Main Stack Group: Centered -->
+    <g transform="translate(256, 270)">
+        
+        <!-- Card 1: Back, Rotated Left, Darker -->
+        <!-- Represents the foundation/base layer -->
+        <rect x="-100" y="-140" width="200" height="280" rx="32" 
+              transform="rotate(-20) translate(-40, 10)" 
+              fill="url(#card1_grad)" 
+              stroke="#6C63FF" stroke-width="2" stroke-opacity="0.2"/>
+
+        <!-- Card 2: Middle, Upright, Main Violet -->
+        <!-- Represents the logic/processing layer -->
+        <rect x="-100" y="-140" width="200" height="280" rx="32" 
+              transform="rotate(0) translate(0, -10)" 
+              fill="url(#card2_grad)"/>
+
+        <!-- Card 3: Front, Rotated Right, Amber Accent -->
+        <!-- Represents the rendered output/light -->
+        <rect x="-100" y="-140" width="200" height="280" rx="32" 
+              transform="rotate(20) translate(40, 10)" 
+              fill="url(#card3_grad)" 
+              style="mix-blend-mode: normal;"/>
+        
+        <!-- Refractive Highlight on Top Card -->
+        <rect x="-100" y="-140" width="200" height="280" rx="32" 
+              transform="rotate(20) translate(40, 10)" 
+              fill="white" fill-opacity="0.1" 
+              mask="url(#highlight-mask)"/>
+
+    </g>
+
+    <!-- Overlay Details: Subtle geometric intersection highlight to emphasize "Prism" -->
+    <!-- Creating a small diamond shape where they overlap naturally occurs visually -->
+    
+</svg>
